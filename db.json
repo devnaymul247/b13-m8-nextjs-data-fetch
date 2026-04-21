@@ -1,0 +1,58 @@
+{
+    "products": [
+  {
+    "id": 1,
+    "name": "Whey Protein Powder plus",
+    "category": "Supplements",
+    "price": 49.99,
+    "stock": 25,
+    "image": "/images/whey-protein.jpg",
+    "description": "High-quality whey protein for muscle recovery and growth."
+  },
+  {
+    "id": 2,
+    "name": "Yoga Mat",
+    "category": "Fitness Gear",
+    "price": 24.99,
+    "stock": 40,
+    "image": "/images/yoga-mat.jpg",
+    "description": "Non-slip yoga mat with extra cushioning for comfort."
+  },
+  {
+    "id": 3,
+    "name": "Adjustable Dumbbells",
+    "category": "Equipment",
+    "price": 199.99,
+    "stock": 12,
+    "image": "/images/dumbbells.jpg",
+    "description": "Space-saving adjustable dumbbells for home workouts."
+  },
+  {
+    "id": 4,
+    "name": "Resistance Bands Set",
+    "category": "Accessories",
+    "price": 19.99,
+    "stock": 35,
+    "image": "/images/resistance-bands.jpg",
+    "description": "Set of 5 resistance bands with different strength levels."
+  },
+  {
+    "id": 5,
+    "name": "Gym Water Bottle",
+    "category": "Lifestyle",
+    "price": 14.99,
+    "stock": 50,
+    "image": "/images/water-bottle.jpg",
+    "description": "Leak-proof reusable water bottle for workouts."
+  },
+  {
+    "id": 6,
+    "name": "Training Gloves",
+    "category": "Accessories",
+    "price": 29.99,
+    "stock": 20,
+    "image": "/images/training-gloves.jpg",
+    "description": "Comfortable gym gloves with wrist support and grip."
+  }
+]
+}
